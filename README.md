@@ -156,25 +156,26 @@ Visit `http://localhost:5173` — the app connects to the backend at `localhost:
 
 The baseline agent is a simple single-chain LLM that dumps the last 50 transactions into context and answers directly — no MCP, no memory, no structured tool calls.
 
-### Benchmark Results
+### How They Compare
 
-| Metric | MCP Agent | Baseline Agent | Improvement |
-|--------|-----------|---------------|-------------|
-| **Accuracy** | ~90% | ~65% | +38% |
-| **Avg Latency** | ~3.2s | ~2.1s | -34% (MCP slower due to tool calls) |
-| **Tool Calls/Query** | 1.8 avg | 0 | N/A |
-| **Memory Recall** | ✅ Yes | ❌ No | ∞ |
-| **Anomaly Detection** | ✅ Structured | ⚠️ Approximate | Significantly better |
-| **Budget Tracking** | ✅ Persistent | ❌ None | ∞ |
-| **Data Coverage** | All 272 txns | Last 50 txns | 5.4x more data |
+| Capability | MCP Agent | Baseline Agent |
+|-----------|-----------|---------------|
+| **Data Access** | All 272 transactions via filtered tool calls | Last 50 transactions dumped into context |
+| **Memory** | ✅ Persistent across sessions (Mem0) | ❌ No memory |
+| **Anomaly Detection** | ✅ Structured analysis with thresholds | ❌ Not available |
+| **Budget Tracking** | ✅ Persistent budgets with real-time checks | ❌ Not available |
+| **Tool Calls** | Uses specific MCP tools per query | Zero — raw LLM inference only |
+| **Latency** | Slightly higher (tool call overhead) | Slightly faster (single LLM call) |
 
-> **Key insight**: The MCP agent trades ~1s of latency for dramatically better accuracy and capabilities. The baseline struggles with questions about older transactions (it only sees 50), can't remember budgets, and approximates anomaly detection. The MCP agent's tool-based approach means it can precisely filter, aggregate, and cross-reference data.
+> **Key difference**: The baseline agent can only answer basic spending questions using the last 50 transactions it sees in its context window. It can't remember budgets, detect anomalies with thresholds, or access older data. The MCP agent uses structured tool calls to query the full dataset precisely.
+>
+> Run `POST /api/benchmark` to generate your own live comparison numbers.
 
 ### Sample Benchmark Questions
-1. "How much did I spend on food last month?" — MCP uses `get_spending_summary` with date filter → exact answer
-2. "Any unusual transactions?" — MCP uses `detect_anomalies` → structured flags with reasons
-3. "Am I over my grocery budget?" — MCP uses `check_budget` → exact % and remaining amount
-4. "What's my average daily spending?" — MCP aggregates all data; baseline approximates from 50 txns
+1. "How much did I spend on food last month?" — MCP uses `get_spending_summary` with date filter
+2. "Any unusual transactions?" — MCP uses `detect_anomalies` with configurable thresholds
+3. "Am I over my grocery budget?" — MCP uses `check_budget` for exact % and remaining amount
+4. "What's my average daily spending?" — MCP aggregates all 272 transactions; baseline approximates from 50
 
 ## Project Metrics
 
