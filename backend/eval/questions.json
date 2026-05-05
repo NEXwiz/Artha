@@ -1,0 +1,22 @@
+[
+  {"question": "How much did I spend on food last month?", "category": "spending_query", "expected_tool": "get_spending_summary"},
+  {"question": "Any unusual transactions this week?", "category": "anomaly_detection", "expected_tool": "detect_anomalies"},
+  {"question": "Am I over my grocery budget?", "category": "budget_alert", "expected_tool": "check_budget"},
+  {"question": "What's my current account balance?", "category": "spending_query", "expected_tool": "get_account_summary"},
+  {"question": "Show me all Swiggy transactions", "category": "spending_query", "expected_tool": "search_transactions"},
+  {"question": "Set a budget of ₹5000 for groceries this month", "category": "budget_alert", "expected_tool": "set_budget"},
+  {"question": "What's my average daily spending?", "category": "spending_query", "expected_tool": "get_spending_summary"},
+  {"question": "Which category do I spend the most on?", "category": "spending_query", "expected_tool": "get_spending_summary"},
+  {"question": "Show me transactions above ₹5000", "category": "spending_query", "expected_tool": "get_transactions"},
+  {"question": "How much did I spend on Uber and Ola combined?", "category": "spending_query", "expected_tool": "get_spending_summary"},
+  {"question": "Any late night transactions?", "category": "anomaly_detection", "expected_tool": "detect_anomalies"},
+  {"question": "Compare my food vs grocery spending", "category": "spending_query", "expected_tool": "get_spending_summary"},
+  {"question": "What are my top 5 merchants by spending?", "category": "spending_query", "expected_tool": "get_spending_summary"},
+  {"question": "How much did I spend in March?", "category": "spending_query", "expected_tool": "get_spending_summary"},
+  {"question": "Set a monthly entertainment budget of ₹2000", "category": "budget_alert", "expected_tool": "set_budget"},
+  {"question": "Give me financial advice based on my spending", "category": "financial_advice", "expected_tool": "get_spending_summary"},
+  {"question": "How many transactions did I make this month?", "category": "spending_query", "expected_tool": "get_transactions"},
+  {"question": "Show me all salary credits", "category": "spending_query", "expected_tool": "search_transactions"},
+  {"question": "What percentage of my income do I spend on food?", "category": "financial_advice", "expected_tool": "get_spending_summary"},
+  {"question": "Delete my grocery budget", "category": "budget_alert", "expected_tool": "delete_budget"}
+]

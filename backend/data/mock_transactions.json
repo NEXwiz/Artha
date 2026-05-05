@@ -1,0 +1,2753 @@
+{
+  "type": "deposit",
+  "maskedAccountNumber": "XXXX XXXX 4523",
+  "linkRefNumber": "SETU-AA-MOCK-001",
+  "profile": {
+    "holders": [
+      {
+        "name": "Vaibhav Gupta",
+        "dob": "1997-06-15",
+        "mobile": "+91-98XXXXX890"
+      }
+    ]
+  },
+  "summary": {
+    "type": "SAVINGS",
+    "branch": "Koramangala",
+    "ifscCode": "HDFC0001234",
+    "currency": "INR",
+    "currentBalance": "-105389.66",
+    "balanceDateTime": "2026-04-30T23:59:59+05:30",
+    "status": "ACTIVE"
+  },
+  "transactions": {
+    "startDate": "2026-02-01",
+    "endDate": "2026-04-30",
+    "transaction": [
+      {
+        "txnId": "TXN00001000",
+        "narration": "NEFT/Salary/TechCorp India",
+        "type": "CREDIT",
+        "amount": 65000.0,
+        "currentBalance": 265000.0,
+        "txnTimestamp": "2026-02-01T09:00:00+05:30",
+        "category": "Income",
+        "merchant": "TechCorp India"
+      },
+      {
+        "txnId": "TXN00001003",
+        "narration": "UPI/KFC",
+        "type": "DEBIT",
+        "amount": 273.47,
+        "currentBalance": 394726.53,
+        "txnTimestamp": "2026-02-01T11:47:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "KFC"
+      },
+      {
+        "txnId": "TXN00001004",
+        "narration": "UPI/JioMart",
+        "type": "DEBIT",
+        "amount": 1170.42,
+        "currentBalance": 393556.11,
+        "txnTimestamp": "2026-02-02T07:05:00+05:30",
+        "category": "Groceries",
+        "merchant": "JioMart"
+      },
+      {
+        "txnId": "TXN00001005",
+        "narration": "UPI/Indian Oil",
+        "type": "DEBIT",
+        "amount": 2005.05,
+        "currentBalance": 391551.06,
+        "txnTimestamp": "2026-02-03T13:45:00+05:30",
+        "category": "Transport",
+        "merchant": "Indian Oil"
+      },
+      {
+        "txnId": "TXN00001006",
+        "narration": "UPI/Pharmeasy",
+        "type": "DEBIT",
+        "amount": 756.43,
+        "currentBalance": 390794.63,
+        "txnTimestamp": "2026-02-03T15:51:00+05:30",
+        "category": "Health",
+        "merchant": "Pharmeasy"
+      },
+      {
+        "txnId": "TXN00001007",
+        "narration": "UPI/Nykaa",
+        "type": "DEBIT",
+        "amount": 1152.7,
+        "currentBalance": 389641.93,
+        "txnTimestamp": "2026-02-04T11:13:00+05:30",
+        "category": "Shopping",
+        "merchant": "Nykaa"
+      },
+      {
+        "txnId": "TXN00001009",
+        "narration": "UPI/PVR Cinemas",
+        "type": "DEBIT",
+        "amount": 342.58,
+        "currentBalance": 387911.54,
+        "txnTimestamp": "2026-02-05T08:46:00+05:30",
+        "category": "Entertainment",
+        "merchant": "PVR Cinemas"
+      },
+      {
+        "txnId": "TXN00001008",
+        "narration": "UPI/BigBasket",
+        "type": "DEBIT",
+        "amount": 1387.81,
+        "currentBalance": 388254.12,
+        "txnTimestamp": "2026-02-05T18:54:00+05:30",
+        "category": "Groceries",
+        "merchant": "BigBasket"
+      },
+      {
+        "txnId": "TXN00001010",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 812.07,
+        "currentBalance": 387099.47,
+        "txnTimestamp": "2026-02-05T19:05:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001013",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 889.04,
+        "currentBalance": 384995.19,
+        "txnTimestamp": "2026-02-06T10:24:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001012",
+        "narration": "UPI/Uber",
+        "type": "DEBIT",
+        "amount": 118.33,
+        "currentBalance": 385884.23,
+        "txnTimestamp": "2026-02-06T14:49:00+05:30",
+        "category": "Transport",
+        "merchant": "Uber"
+      },
+      {
+        "txnId": "TXN00001015",
+        "narration": "UPI/Spotify",
+        "type": "DEBIT",
+        "amount": 131.57,
+        "currentBalance": 383373.66,
+        "txnTimestamp": "2026-02-06T15:44:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Spotify"
+      },
+      {
+        "txnId": "TXN00001014",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 1489.96,
+        "currentBalance": 383505.23,
+        "txnTimestamp": "2026-02-06T18:10:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001011",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 1096.91,
+        "currentBalance": 386002.56,
+        "txnTimestamp": "2026-02-06T18:36:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001016",
+        "narration": "UPI/Croma",
+        "type": "DEBIT",
+        "amount": 18769.92,
+        "currentBalance": 364603.74,
+        "txnTimestamp": "2026-02-07T12:29:00+05:30",
+        "category": "Shopping",
+        "merchant": "Croma"
+      },
+      {
+        "txnId": "TXN00001019",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 399.35,
+        "currentBalance": 363169.11,
+        "txnTimestamp": "2026-02-08T17:13:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001018",
+        "narration": "UPI/Starbucks",
+        "type": "DEBIT",
+        "amount": 537.63,
+        "currentBalance": 363568.46,
+        "txnTimestamp": "2026-02-08T17:25:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Starbucks"
+      },
+      {
+        "txnId": "TXN00001017",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 497.65,
+        "currentBalance": 364106.09,
+        "txnTimestamp": "2026-02-08T17:53:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001020",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 4654.05,
+        "currentBalance": 358515.06,
+        "txnTimestamp": "2026-02-08T21:09:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001023",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 2741.92,
+        "currentBalance": 347017.06,
+        "txnTimestamp": "2026-02-09T10:09:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001022",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 1178.68,
+        "currentBalance": 349758.98,
+        "txnTimestamp": "2026-02-09T14:08:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001021",
+        "narration": "UPI/Flipkart",
+        "type": "DEBIT",
+        "amount": 7577.4,
+        "currentBalance": 350937.66,
+        "txnTimestamp": "2026-02-09T15:47:00+05:30",
+        "category": "Shopping",
+        "merchant": "Flipkart"
+      },
+      {
+        "txnId": "TXN00001025",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 1128.54,
+        "currentBalance": 345448.76,
+        "txnTimestamp": "2026-02-10T07:43:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001024",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 439.76,
+        "currentBalance": 346577.3,
+        "txnTimestamp": "2026-02-10T19:38:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001026",
+        "narration": "UPI/Electricity Board",
+        "type": "DEBIT",
+        "amount": 1101.19,
+        "currentBalance": 344347.57,
+        "txnTimestamp": "2026-02-11T20:10:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Electricity Board"
+      },
+      {
+        "txnId": "TXN00001029",
+        "narration": "UPI/Hotstar",
+        "type": "DEBIT",
+        "amount": 229.91,
+        "currentBalance": 340180.25,
+        "txnTimestamp": "2026-02-12T07:38:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Hotstar"
+      },
+      {
+        "txnId": "TXN00001027",
+        "narration": "UPI/KFC",
+        "type": "DEBIT",
+        "amount": 491.57,
+        "currentBalance": 343856.0,
+        "txnTimestamp": "2026-02-12T12:32:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "KFC"
+      },
+      {
+        "txnId": "TXN00001028",
+        "narration": "UPI/DMart",
+        "type": "DEBIT",
+        "amount": 3445.84,
+        "currentBalance": 340410.16,
+        "txnTimestamp": "2026-02-12T13:09:00+05:30",
+        "category": "Groceries",
+        "merchant": "DMart"
+      },
+      {
+        "txnId": "TXN00001030",
+        "narration": "UPI/BookMyShow",
+        "type": "DEBIT",
+        "amount": 211.69,
+        "currentBalance": 339968.56,
+        "txnTimestamp": "2026-02-12T18:56:00+05:30",
+        "category": "Entertainment",
+        "merchant": "BookMyShow"
+      },
+      {
+        "txnId": "TXN00001031",
+        "narration": "UPI/Uber",
+        "type": "DEBIT",
+        "amount": 196.35,
+        "currentBalance": 339772.21,
+        "txnTimestamp": "2026-02-13T09:05:00+05:30",
+        "category": "Transport",
+        "merchant": "Uber"
+      },
+      {
+        "txnId": "TXN00001032",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 3430.75,
+        "currentBalance": 336341.46,
+        "txnTimestamp": "2026-02-13T11:08:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001033",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 912.82,
+        "currentBalance": 335428.64,
+        "txnTimestamp": "2026-02-13T20:13:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001036",
+        "narration": "UPI/Starbucks",
+        "type": "DEBIT",
+        "amount": 455.95,
+        "currentBalance": 333707.35,
+        "txnTimestamp": "2026-02-14T07:04:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Starbucks"
+      },
+      {
+        "txnId": "TXN00001037",
+        "narration": "UPI/Starbucks",
+        "type": "DEBIT",
+        "amount": 273.59,
+        "currentBalance": 333433.76,
+        "txnTimestamp": "2026-02-14T08:55:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Starbucks"
+      },
+      {
+        "txnId": "TXN00001035",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 1167.51,
+        "currentBalance": 334163.3,
+        "txnTimestamp": "2026-02-14T09:21:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001038",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 430.37,
+        "currentBalance": 333003.39,
+        "txnTimestamp": "2026-02-14T15:42:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001034",
+        "narration": "UPI/Rapido",
+        "type": "DEBIT",
+        "amount": 97.83,
+        "currentBalance": 335330.81,
+        "txnTimestamp": "2026-02-14T18:28:00+05:30",
+        "category": "Transport",
+        "merchant": "Rapido"
+      },
+      {
+        "txnId": "TXN00001040",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 2571.23,
+        "currentBalance": 329601.38,
+        "txnTimestamp": "2026-02-15T10:42:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001268",
+        "narration": "UPI/Croma",
+        "type": "DEBIT",
+        "amount": 45000.0,
+        "currentBalance": -12889.66,
+        "txnTimestamp": "2026-02-15T14:30:00+05:30",
+        "category": "Shopping",
+        "merchant": "Croma",
+        "is_anomaly": true
+      },
+      {
+        "txnId": "TXN00001042",
+        "narration": "UPI/Zomato",
+        "type": "DEBIT",
+        "amount": 242.43,
+        "currentBalance": 328973.97,
+        "txnTimestamp": "2026-02-15T17:51:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Zomato"
+      },
+      {
+        "txnId": "TXN00001041",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 384.98,
+        "currentBalance": 329216.4,
+        "txnTimestamp": "2026-02-15T21:55:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001039",
+        "narration": "UPI/Indian Oil",
+        "type": "DEBIT",
+        "amount": 830.78,
+        "currentBalance": 332172.61,
+        "txnTimestamp": "2026-02-15T22:15:00+05:30",
+        "category": "Transport",
+        "merchant": "Indian Oil"
+      },
+      {
+        "txnId": "TXN00001043",
+        "narration": "UPI/Ola",
+        "type": "DEBIT",
+        "amount": 150.38,
+        "currentBalance": 328823.59,
+        "txnTimestamp": "2026-02-16T21:08:00+05:30",
+        "category": "Transport",
+        "merchant": "Ola"
+      },
+      {
+        "txnId": "TXN00001045",
+        "narration": "UPI/BigBasket",
+        "type": "DEBIT",
+        "amount": 2095.58,
+        "currentBalance": 324199.92,
+        "txnTimestamp": "2026-02-17T07:05:00+05:30",
+        "category": "Groceries",
+        "merchant": "BigBasket"
+      },
+      {
+        "txnId": "TXN00001047",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 412.81,
+        "currentBalance": 323556.74,
+        "txnTimestamp": "2026-02-17T07:24:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001044",
+        "narration": "UPI/Myntra",
+        "type": "DEBIT",
+        "amount": 2528.09,
+        "currentBalance": 326295.5,
+        "txnTimestamp": "2026-02-17T09:28:00+05:30",
+        "category": "Shopping",
+        "merchant": "Myntra"
+      },
+      {
+        "txnId": "TXN00001046",
+        "narration": "UPI/Ola",
+        "type": "DEBIT",
+        "amount": 230.37,
+        "currentBalance": 323969.55,
+        "txnTimestamp": "2026-02-17T22:13:00+05:30",
+        "category": "Transport",
+        "merchant": "Ola"
+      },
+      {
+        "txnId": "TXN00001049",
+        "narration": "UPI/Rapido",
+        "type": "DEBIT",
+        "amount": 67.01,
+        "currentBalance": 320220.71,
+        "txnTimestamp": "2026-02-18T08:37:00+05:30",
+        "category": "Transport",
+        "merchant": "Rapido"
+      },
+      {
+        "txnId": "TXN00001048",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 3269.02,
+        "currentBalance": 320287.72,
+        "txnTimestamp": "2026-02-18T22:09:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001050",
+        "narration": "UPI/Haldirams",
+        "type": "DEBIT",
+        "amount": 117.15,
+        "currentBalance": 320103.56,
+        "txnTimestamp": "2026-02-18T22:32:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Haldirams"
+      },
+      {
+        "txnId": "TXN00001053",
+        "narration": "UPI/JioMart",
+        "type": "DEBIT",
+        "amount": 766.3,
+        "currentBalance": 306757.49,
+        "txnTimestamp": "2026-02-19T08:39:00+05:30",
+        "category": "Groceries",
+        "merchant": "JioMart"
+      },
+      {
+        "txnId": "TXN00001051",
+        "narration": "UPI/Amazon",
+        "type": "DEBIT",
+        "amount": 7698.0,
+        "currentBalance": 312405.56,
+        "txnTimestamp": "2026-02-19T09:54:00+05:30",
+        "category": "Shopping",
+        "merchant": "Amazon"
+      },
+      {
+        "txnId": "TXN00001052",
+        "narration": "UPI/Amazon",
+        "type": "DEBIT",
+        "amount": 4881.77,
+        "currentBalance": 307523.79,
+        "txnTimestamp": "2026-02-19T14:25:00+05:30",
+        "category": "Shopping",
+        "merchant": "Amazon"
+      },
+      {
+        "txnId": "TXN00001055",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 600.84,
+        "currentBalance": 305603.34,
+        "txnTimestamp": "2026-02-19T17:15:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001054",
+        "narration": "UPI/Zepto",
+        "type": "DEBIT",
+        "amount": 553.31,
+        "currentBalance": 306204.18,
+        "txnTimestamp": "2026-02-19T17:59:00+05:30",
+        "category": "Groceries",
+        "merchant": "Zepto"
+      },
+      {
+        "txnId": "TXN00001057",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 203.19,
+        "currentBalance": 304343.37,
+        "txnTimestamp": "2026-02-20T10:04:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001056",
+        "narration": "UPI/Pharmeasy",
+        "type": "DEBIT",
+        "amount": 1056.78,
+        "currentBalance": 304546.56,
+        "txnTimestamp": "2026-02-20T16:29:00+05:30",
+        "category": "Health",
+        "merchant": "Pharmeasy"
+      },
+      {
+        "txnId": "TXN00001058",
+        "narration": "UPI/Indian Oil",
+        "type": "DEBIT",
+        "amount": 1163.0,
+        "currentBalance": 303180.37,
+        "txnTimestamp": "2026-02-20T18:56:00+05:30",
+        "category": "Transport",
+        "merchant": "Indian Oil"
+      },
+      {
+        "txnId": "TXN00001059",
+        "narration": "UPI/Rapido",
+        "type": "DEBIT",
+        "amount": 78.45,
+        "currentBalance": 303101.92,
+        "txnTimestamp": "2026-02-21T21:53:00+05:30",
+        "category": "Transport",
+        "merchant": "Rapido"
+      },
+      {
+        "txnId": "TXN00001060",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 1185.47,
+        "currentBalance": 301916.45,
+        "txnTimestamp": "2026-02-22T07:42:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001064",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 739.68,
+        "currentBalance": 297404.33,
+        "txnTimestamp": "2026-02-22T08:05:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001061",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 952.59,
+        "currentBalance": 300963.86,
+        "txnTimestamp": "2026-02-22T11:16:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001062",
+        "narration": "UPI/BigBasket",
+        "type": "DEBIT",
+        "amount": 2330.28,
+        "currentBalance": 298633.58,
+        "txnTimestamp": "2026-02-22T11:17:00+05:30",
+        "category": "Groceries",
+        "merchant": "BigBasket"
+      },
+      {
+        "txnId": "TXN00001063",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 489.57,
+        "currentBalance": 298144.01,
+        "txnTimestamp": "2026-02-22T17:13:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001068",
+        "narration": "UPI/Haldirams",
+        "type": "DEBIT",
+        "amount": 274.75,
+        "currentBalance": 295991.48,
+        "txnTimestamp": "2026-02-23T11:27:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Haldirams"
+      },
+      {
+        "txnId": "TXN00001067",
+        "narration": "UPI/Zomato",
+        "type": "DEBIT",
+        "amount": 252.67,
+        "currentBalance": 296266.23,
+        "txnTimestamp": "2026-02-23T11:34:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Zomato"
+      },
+      {
+        "txnId": "TXN00001065",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 241.69,
+        "currentBalance": 297162.64,
+        "txnTimestamp": "2026-02-23T11:40:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001066",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 643.74,
+        "currentBalance": 296518.9,
+        "txnTimestamp": "2026-02-23T20:35:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001069",
+        "narration": "UPI/KFC",
+        "type": "DEBIT",
+        "amount": 309.4,
+        "currentBalance": 295682.08,
+        "txnTimestamp": "2026-02-24T08:57:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "KFC"
+      },
+      {
+        "txnId": "TXN00001070",
+        "narration": "UPI/Hotstar",
+        "type": "DEBIT",
+        "amount": 251.31,
+        "currentBalance": 295430.77,
+        "txnTimestamp": "2026-02-24T10:22:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Hotstar"
+      },
+      {
+        "txnId": "TXN00001072",
+        "narration": "UPI/Flipkart",
+        "type": "DEBIT",
+        "amount": 8873.45,
+        "currentBalance": 284608.47,
+        "txnTimestamp": "2026-02-25T07:11:00+05:30",
+        "category": "Shopping",
+        "merchant": "Flipkart"
+      },
+      {
+        "txnId": "TXN00001074",
+        "narration": "UPI/Amazon",
+        "type": "DEBIT",
+        "amount": 3245.57,
+        "currentBalance": 280681.56,
+        "txnTimestamp": "2026-02-25T08:54:00+05:30",
+        "category": "Shopping",
+        "merchant": "Amazon"
+      },
+      {
+        "txnId": "TXN00001073",
+        "narration": "UPI/BookMyShow",
+        "type": "DEBIT",
+        "amount": 681.34,
+        "currentBalance": 283927.13,
+        "txnTimestamp": "2026-02-25T14:17:00+05:30",
+        "category": "Entertainment",
+        "merchant": "BookMyShow"
+      },
+      {
+        "txnId": "TXN00001071",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 1948.85,
+        "currentBalance": 293481.92,
+        "txnTimestamp": "2026-02-25T14:55:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001075",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 1017.68,
+        "currentBalance": 279663.88,
+        "txnTimestamp": "2026-02-25T21:22:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001078",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 1028.53,
+        "currentBalance": 278375.73,
+        "txnTimestamp": "2026-02-26T07:07:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001076",
+        "narration": "UPI/Ola",
+        "type": "DEBIT",
+        "amount": 88.76,
+        "currentBalance": 279575.12,
+        "txnTimestamp": "2026-02-26T13:25:00+05:30",
+        "category": "Transport",
+        "merchant": "Ola"
+      },
+      {
+        "txnId": "TXN00001077",
+        "narration": "UPI/Spotify",
+        "type": "DEBIT",
+        "amount": 170.86,
+        "currentBalance": 279404.26,
+        "txnTimestamp": "2026-02-26T15:22:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Spotify"
+      },
+      {
+        "txnId": "TXN00001081",
+        "narration": "UPI/Zepto",
+        "type": "DEBIT",
+        "amount": 727.64,
+        "currentBalance": 252310.3,
+        "txnTimestamp": "2026-02-27T13:16:00+05:30",
+        "category": "Groceries",
+        "merchant": "Zepto"
+      },
+      {
+        "txnId": "TXN00001079",
+        "narration": "UPI/Croma",
+        "type": "DEBIT",
+        "amount": 24138.29,
+        "currentBalance": 254237.44,
+        "txnTimestamp": "2026-02-27T15:02:00+05:30",
+        "category": "Shopping",
+        "merchant": "Croma"
+      },
+      {
+        "txnId": "TXN00001080",
+        "narration": "UPI/JioMart",
+        "type": "DEBIT",
+        "amount": 1199.5,
+        "currentBalance": 253037.94,
+        "txnTimestamp": "2026-02-27T17:27:00+05:30",
+        "category": "Groceries",
+        "merchant": "JioMart"
+      },
+      {
+        "txnId": "TXN00001082",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 1087.85,
+        "currentBalance": 251222.45,
+        "txnTimestamp": "2026-02-28T13:23:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001001",
+        "narration": "NEFT/Salary/TechCorp India",
+        "type": "CREDIT",
+        "amount": 65000.0,
+        "currentBalance": 330000.0,
+        "txnTimestamp": "2026-03-01T09:00:00+05:30",
+        "category": "Income",
+        "merchant": "TechCorp India"
+      },
+      {
+        "txnId": "TXN00001083",
+        "narration": "UPI/DMart",
+        "type": "DEBIT",
+        "amount": 2681.04,
+        "currentBalance": 248541.41,
+        "txnTimestamp": "2026-03-01T10:46:00+05:30",
+        "category": "Groceries",
+        "merchant": "DMart"
+      },
+      {
+        "txnId": "TXN00001085",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 479.18,
+        "currentBalance": 247483.87,
+        "txnTimestamp": "2026-03-01T13:26:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001086",
+        "narration": "UPI/Pharmeasy",
+        "type": "DEBIT",
+        "amount": 980.95,
+        "currentBalance": 246502.92,
+        "txnTimestamp": "2026-03-01T16:25:00+05:30",
+        "category": "Health",
+        "merchant": "Pharmeasy"
+      },
+      {
+        "txnId": "TXN00001084",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 578.36,
+        "currentBalance": 247963.05,
+        "txnTimestamp": "2026-03-01T20:20:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001089",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 924.23,
+        "currentBalance": 244827.55,
+        "txnTimestamp": "2026-03-02T09:18:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001091",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 682.94,
+        "currentBalance": 243577.32,
+        "txnTimestamp": "2026-03-02T11:01:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001088",
+        "narration": "UPI/BookMyShow",
+        "type": "DEBIT",
+        "amount": 465.07,
+        "currentBalance": 245751.78,
+        "txnTimestamp": "2026-03-02T13:32:00+05:30",
+        "category": "Entertainment",
+        "merchant": "BookMyShow"
+      },
+      {
+        "txnId": "TXN00001090",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 567.29,
+        "currentBalance": 244260.26,
+        "txnTimestamp": "2026-03-02T14:43:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001087",
+        "narration": "UPI/KFC",
+        "type": "DEBIT",
+        "amount": 286.07,
+        "currentBalance": 246216.85,
+        "txnTimestamp": "2026-03-02T20:50:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "KFC"
+      },
+      {
+        "txnId": "TXN00001092",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 44.45,
+        "currentBalance": 243532.87,
+        "txnTimestamp": "2026-03-03T09:29:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001095",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 2126.96,
+        "currentBalance": 240621.24,
+        "txnTimestamp": "2026-03-04T10:29:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001093",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 39.78,
+        "currentBalance": 243493.09,
+        "txnTimestamp": "2026-03-04T14:09:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001094",
+        "narration": "UPI/Zomato",
+        "type": "DEBIT",
+        "amount": 744.89,
+        "currentBalance": 242748.2,
+        "txnTimestamp": "2026-03-04T14:11:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Zomato"
+      },
+      {
+        "txnId": "TXN00001096",
+        "narration": "UPI/Nykaa",
+        "type": "DEBIT",
+        "amount": 2069.22,
+        "currentBalance": 238552.02,
+        "txnTimestamp": "2026-03-04T17:48:00+05:30",
+        "category": "Shopping",
+        "merchant": "Nykaa"
+      },
+      {
+        "txnId": "TXN00001097",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 1281.01,
+        "currentBalance": 237271.01,
+        "txnTimestamp": "2026-03-05T12:47:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001099",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 736.14,
+        "currentBalance": 233757.3,
+        "txnTimestamp": "2026-03-05T14:17:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001100",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 2610.99,
+        "currentBalance": 231146.31,
+        "txnTimestamp": "2026-03-05T14:17:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001098",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 2777.57,
+        "currentBalance": 234493.44,
+        "txnTimestamp": "2026-03-05T14:53:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001102",
+        "narration": "UPI/Pharmeasy",
+        "type": "DEBIT",
+        "amount": 1103.67,
+        "currentBalance": 229764.44,
+        "txnTimestamp": "2026-03-06T09:26:00+05:30",
+        "category": "Health",
+        "merchant": "Pharmeasy"
+      },
+      {
+        "txnId": "TXN00001101",
+        "narration": "UPI/PVR Cinemas",
+        "type": "DEBIT",
+        "amount": 278.2,
+        "currentBalance": 230868.11,
+        "txnTimestamp": "2026-03-06T11:14:00+05:30",
+        "category": "Entertainment",
+        "merchant": "PVR Cinemas"
+      },
+      {
+        "txnId": "TXN00001103",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 470.68,
+        "currentBalance": 229293.76,
+        "txnTimestamp": "2026-03-06T20:03:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001104",
+        "narration": "UPI/Cult.fit",
+        "type": "DEBIT",
+        "amount": 1404.84,
+        "currentBalance": 227888.92,
+        "txnTimestamp": "2026-03-07T07:54:00+05:30",
+        "category": "Health",
+        "merchant": "Cult.fit"
+      },
+      {
+        "txnId": "TXN00001105",
+        "narration": "UPI/Cult.fit",
+        "type": "DEBIT",
+        "amount": 505.9,
+        "currentBalance": 227383.02,
+        "txnTimestamp": "2026-03-07T18:19:00+05:30",
+        "category": "Health",
+        "merchant": "Cult.fit"
+      },
+      {
+        "txnId": "TXN00001107",
+        "narration": "UPI/Rapido",
+        "type": "DEBIT",
+        "amount": 104.09,
+        "currentBalance": 225334.4,
+        "txnTimestamp": "2026-03-08T07:24:00+05:30",
+        "category": "Transport",
+        "merchant": "Rapido"
+      },
+      {
+        "txnId": "TXN00001106",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 1944.53,
+        "currentBalance": 225438.49,
+        "txnTimestamp": "2026-03-08T14:31:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001109",
+        "narration": "UPI/Croma",
+        "type": "DEBIT",
+        "amount": 14284.84,
+        "currentBalance": 210415.05,
+        "txnTimestamp": "2026-03-08T19:37:00+05:30",
+        "category": "Shopping",
+        "merchant": "Croma"
+      },
+      {
+        "txnId": "TXN00001108",
+        "narration": "UPI/BookMyShow",
+        "type": "DEBIT",
+        "amount": 634.51,
+        "currentBalance": 224699.89,
+        "txnTimestamp": "2026-03-08T21:58:00+05:30",
+        "category": "Entertainment",
+        "merchant": "BookMyShow"
+      },
+      {
+        "txnId": "TXN00001269",
+        "narration": "UPI/Unknown Merchant",
+        "type": "DEBIT",
+        "amount": 28000.0,
+        "currentBalance": -40889.66,
+        "txnTimestamp": "2026-03-08T23:45:00+05:30",
+        "category": "Shopping",
+        "merchant": "Unknown Merchant",
+        "is_anomaly": true
+      },
+      {
+        "txnId": "TXN00001114",
+        "narration": "UPI/Haldirams",
+        "type": "DEBIT",
+        "amount": 167.27,
+        "currentBalance": 208328.77,
+        "txnTimestamp": "2026-03-09T09:49:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Haldirams"
+      },
+      {
+        "txnId": "TXN00001110",
+        "narration": "UPI/Zomato",
+        "type": "DEBIT",
+        "amount": 649.92,
+        "currentBalance": 209765.13,
+        "txnTimestamp": "2026-03-09T11:55:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Zomato"
+      },
+      {
+        "txnId": "TXN00001112",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 33.07,
+        "currentBalance": 209177.18,
+        "txnTimestamp": "2026-03-09T19:17:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001111",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 554.88,
+        "currentBalance": 209210.25,
+        "txnTimestamp": "2026-03-09T19:20:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001113",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 681.14,
+        "currentBalance": 208496.04,
+        "txnTimestamp": "2026-03-09T22:01:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001115",
+        "narration": "UPI/Starbucks",
+        "type": "DEBIT",
+        "amount": 319.78,
+        "currentBalance": 208008.99,
+        "txnTimestamp": "2026-03-10T07:39:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Starbucks"
+      },
+      {
+        "txnId": "TXN00001116",
+        "narration": "UPI/Ola",
+        "type": "DEBIT",
+        "amount": 255.22,
+        "currentBalance": 207753.77,
+        "txnTimestamp": "2026-03-11T10:36:00+05:30",
+        "category": "Transport",
+        "merchant": "Ola"
+      },
+      {
+        "txnId": "TXN00001117",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 47.98,
+        "currentBalance": 207705.79,
+        "txnTimestamp": "2026-03-11T18:10:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001121",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 1024.98,
+        "currentBalance": 204520.62,
+        "txnTimestamp": "2026-03-12T08:22:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001118",
+        "narration": "UPI/Blinkit",
+        "type": "DEBIT",
+        "amount": 1450.61,
+        "currentBalance": 206255.18,
+        "txnTimestamp": "2026-03-12T10:37:00+05:30",
+        "category": "Groceries",
+        "merchant": "Blinkit"
+      },
+      {
+        "txnId": "TXN00001120",
+        "narration": "UPI/Uber",
+        "type": "DEBIT",
+        "amount": 336.84,
+        "currentBalance": 205545.6,
+        "txnTimestamp": "2026-03-12T14:06:00+05:30",
+        "category": "Transport",
+        "merchant": "Uber"
+      },
+      {
+        "txnId": "TXN00001122",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 129.65,
+        "currentBalance": 204390.97,
+        "txnTimestamp": "2026-03-12T17:00:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001119",
+        "narration": "UPI/KFC",
+        "type": "DEBIT",
+        "amount": 372.74,
+        "currentBalance": 205882.44,
+        "txnTimestamp": "2026-03-12T19:25:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "KFC"
+      },
+      {
+        "txnId": "TXN00001124",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 882.48,
+        "currentBalance": 201765.57,
+        "txnTimestamp": "2026-03-13T12:46:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001126",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 890.47,
+        "currentBalance": 199847.72,
+        "txnTimestamp": "2026-03-13T14:53:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001123",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 1742.92,
+        "currentBalance": 202648.05,
+        "txnTimestamp": "2026-03-13T18:40:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001125",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 1027.38,
+        "currentBalance": 200738.19,
+        "txnTimestamp": "2026-03-13T22:29:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001127",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 941.41,
+        "currentBalance": 198906.31,
+        "txnTimestamp": "2026-03-14T21:36:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001129",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 1498.96,
+        "currentBalance": 197306.69,
+        "txnTimestamp": "2026-03-15T15:21:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001130",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 931.07,
+        "currentBalance": 196375.62,
+        "txnTimestamp": "2026-03-15T15:35:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001128",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 100.66,
+        "currentBalance": 198805.65,
+        "txnTimestamp": "2026-03-15T17:11:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001131",
+        "narration": "UPI/Starbucks",
+        "type": "DEBIT",
+        "amount": 279.96,
+        "currentBalance": 196095.66,
+        "txnTimestamp": "2026-03-15T20:31:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Starbucks"
+      },
+      {
+        "txnId": "TXN00001132",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 45.84,
+        "currentBalance": 196049.82,
+        "txnTimestamp": "2026-03-15T22:28:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001133",
+        "narration": "UPI/DMart",
+        "type": "DEBIT",
+        "amount": 1275.59,
+        "currentBalance": 194774.23,
+        "txnTimestamp": "2026-03-16T14:19:00+05:30",
+        "category": "Groceries",
+        "merchant": "DMart"
+      },
+      {
+        "txnId": "TXN00001137",
+        "narration": "UPI/JioMart",
+        "type": "DEBIT",
+        "amount": 2387.02,
+        "currentBalance": 191422.57,
+        "txnTimestamp": "2026-03-17T12:12:00+05:30",
+        "category": "Groceries",
+        "merchant": "JioMart"
+      },
+      {
+        "txnId": "TXN00001136",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 271.39,
+        "currentBalance": 193809.59,
+        "txnTimestamp": "2026-03-17T13:20:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001135",
+        "narration": "UPI/Spotify",
+        "type": "DEBIT",
+        "amount": 161.17,
+        "currentBalance": 194080.98,
+        "txnTimestamp": "2026-03-17T15:19:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Spotify"
+      },
+      {
+        "txnId": "TXN00001138",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 31.06,
+        "currentBalance": 191391.51,
+        "txnTimestamp": "2026-03-17T16:06:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001134",
+        "narration": "UPI/BookMyShow",
+        "type": "DEBIT",
+        "amount": 532.08,
+        "currentBalance": 194242.15,
+        "txnTimestamp": "2026-03-17T18:27:00+05:30",
+        "category": "Entertainment",
+        "merchant": "BookMyShow"
+      },
+      {
+        "txnId": "TXN00001140",
+        "narration": "UPI/Myntra",
+        "type": "DEBIT",
+        "amount": 609.37,
+        "currentBalance": 190366.61,
+        "txnTimestamp": "2026-03-18T08:35:00+05:30",
+        "category": "Shopping",
+        "merchant": "Myntra"
+      },
+      {
+        "txnId": "TXN00001139",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 415.53,
+        "currentBalance": 190975.98,
+        "txnTimestamp": "2026-03-18T16:00:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001141",
+        "narration": "UPI/Nykaa",
+        "type": "DEBIT",
+        "amount": 487.25,
+        "currentBalance": 189879.36,
+        "txnTimestamp": "2026-03-19T07:36:00+05:30",
+        "category": "Shopping",
+        "merchant": "Nykaa"
+      },
+      {
+        "txnId": "TXN00001142",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 1270.2,
+        "currentBalance": 188609.16,
+        "txnTimestamp": "2026-03-19T17:11:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001143",
+        "narration": "UPI/KFC",
+        "type": "DEBIT",
+        "amount": 482.32,
+        "currentBalance": 188126.84,
+        "txnTimestamp": "2026-03-19T22:07:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "KFC"
+      },
+      {
+        "txnId": "TXN00001144",
+        "narration": "UPI/Cult.fit",
+        "type": "DEBIT",
+        "amount": 574.08,
+        "currentBalance": 187552.76,
+        "txnTimestamp": "2026-03-20T08:09:00+05:30",
+        "category": "Health",
+        "merchant": "Cult.fit"
+      },
+      {
+        "txnId": "TXN00001145",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 994.38,
+        "currentBalance": 186558.38,
+        "txnTimestamp": "2026-03-21T10:35:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001146",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 1611.48,
+        "currentBalance": 184946.9,
+        "txnTimestamp": "2026-03-21T14:49:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001270",
+        "narration": "UPI/International Wire",
+        "type": "DEBIT",
+        "amount": 52000.0,
+        "currentBalance": -92889.66,
+        "txnTimestamp": "2026-03-22T03:15:00+05:30",
+        "category": "Transfer",
+        "merchant": "International Wire",
+        "is_anomaly": true
+      },
+      {
+        "txnId": "TXN00001148",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 489.41,
+        "currentBalance": 183048.99,
+        "txnTimestamp": "2026-03-22T08:39:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001150",
+        "narration": "UPI/Blinkit",
+        "type": "DEBIT",
+        "amount": 435.81,
+        "currentBalance": 181637.46,
+        "txnTimestamp": "2026-03-22T09:10:00+05:30",
+        "category": "Groceries",
+        "merchant": "Blinkit"
+      },
+      {
+        "txnId": "TXN00001149",
+        "narration": "UPI/Blinkit",
+        "type": "DEBIT",
+        "amount": 975.72,
+        "currentBalance": 182073.27,
+        "txnTimestamp": "2026-03-22T15:42:00+05:30",
+        "category": "Groceries",
+        "merchant": "Blinkit"
+      },
+      {
+        "txnId": "TXN00001147",
+        "narration": "UPI/Cult.fit",
+        "type": "DEBIT",
+        "amount": 1408.5,
+        "currentBalance": 183538.4,
+        "txnTimestamp": "2026-03-22T16:55:00+05:30",
+        "category": "Health",
+        "merchant": "Cult.fit"
+      },
+      {
+        "txnId": "TXN00001151",
+        "narration": "UPI/Chai Point",
+        "type": "DEBIT",
+        "amount": 117.58,
+        "currentBalance": 181519.88,
+        "txnTimestamp": "2026-03-22T22:18:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Chai Point"
+      },
+      {
+        "txnId": "TXN00001152",
+        "narration": "UPI/Rapido",
+        "type": "DEBIT",
+        "amount": 150.18,
+        "currentBalance": 181369.7,
+        "txnTimestamp": "2026-03-23T21:04:00+05:30",
+        "category": "Transport",
+        "merchant": "Rapido"
+      },
+      {
+        "txnId": "TXN00001154",
+        "narration": "UPI/JioMart",
+        "type": "DEBIT",
+        "amount": 717.06,
+        "currentBalance": 179757.58,
+        "txnTimestamp": "2026-03-24T11:58:00+05:30",
+        "category": "Groceries",
+        "merchant": "JioMart"
+      },
+      {
+        "txnId": "TXN00001153",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 895.06,
+        "currentBalance": 180474.64,
+        "txnTimestamp": "2026-03-24T13:27:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001155",
+        "narration": "UPI/Amazon",
+        "type": "DEBIT",
+        "amount": 759.21,
+        "currentBalance": 178998.37,
+        "txnTimestamp": "2026-03-25T16:38:00+05:30",
+        "category": "Shopping",
+        "merchant": "Amazon"
+      },
+      {
+        "txnId": "TXN00001156",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 774.1,
+        "currentBalance": 178224.27,
+        "txnTimestamp": "2026-03-25T16:44:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001157",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 440.34,
+        "currentBalance": 177783.93,
+        "txnTimestamp": "2026-03-25T22:28:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001158",
+        "narration": "UPI/Chai Point",
+        "type": "DEBIT",
+        "amount": 160.18,
+        "currentBalance": 177623.75,
+        "txnTimestamp": "2026-03-26T15:01:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Chai Point"
+      },
+      {
+        "txnId": "TXN00001159",
+        "narration": "UPI/Indian Oil",
+        "type": "DEBIT",
+        "amount": 1967.81,
+        "currentBalance": 175655.94,
+        "txnTimestamp": "2026-03-27T07:48:00+05:30",
+        "category": "Transport",
+        "merchant": "Indian Oil"
+      },
+      {
+        "txnId": "TXN00001162",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 1856.03,
+        "currentBalance": 172514.54,
+        "txnTimestamp": "2026-03-28T20:21:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001161",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 797.17,
+        "currentBalance": 174370.57,
+        "txnTimestamp": "2026-03-28T20:40:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001160",
+        "narration": "UPI/Dominos",
+        "type": "DEBIT",
+        "amount": 488.2,
+        "currentBalance": 175167.74,
+        "txnTimestamp": "2026-03-28T21:58:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Dominos"
+      },
+      {
+        "txnId": "TXN00001164",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 380.73,
+        "currentBalance": 171572.08,
+        "txnTimestamp": "2026-03-29T09:20:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001165",
+        "narration": "UPI/Electricity Board",
+        "type": "DEBIT",
+        "amount": 1112.99,
+        "currentBalance": 170459.09,
+        "txnTimestamp": "2026-03-29T19:55:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Electricity Board"
+      },
+      {
+        "txnId": "TXN00001163",
+        "narration": "UPI/Blinkit",
+        "type": "DEBIT",
+        "amount": 561.73,
+        "currentBalance": 171952.81,
+        "txnTimestamp": "2026-03-29T22:18:00+05:30",
+        "category": "Groceries",
+        "merchant": "Blinkit"
+      },
+      {
+        "txnId": "TXN00001168",
+        "narration": "UPI/Starbucks",
+        "type": "DEBIT",
+        "amount": 343.47,
+        "currentBalance": 168098.34,
+        "txnTimestamp": "2026-03-30T11:59:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Starbucks"
+      },
+      {
+        "txnId": "TXN00001166",
+        "narration": "UPI/Barbeque Nation",
+        "type": "DEBIT",
+        "amount": 1502.52,
+        "currentBalance": 168956.57,
+        "txnTimestamp": "2026-03-30T13:33:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Barbeque Nation"
+      },
+      {
+        "txnId": "TXN00001170",
+        "narration": "UPI/Starbucks",
+        "type": "DEBIT",
+        "amount": 498.42,
+        "currentBalance": 165766.73,
+        "txnTimestamp": "2026-03-30T16:35:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Starbucks"
+      },
+      {
+        "txnId": "TXN00001167",
+        "narration": "UPI/PVR Cinemas",
+        "type": "DEBIT",
+        "amount": 514.76,
+        "currentBalance": 168441.81,
+        "txnTimestamp": "2026-03-30T21:48:00+05:30",
+        "category": "Entertainment",
+        "merchant": "PVR Cinemas"
+      },
+      {
+        "txnId": "TXN00001169",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 1833.19,
+        "currentBalance": 166265.15,
+        "txnTimestamp": "2026-03-30T22:07:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001171",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 526.93,
+        "currentBalance": 165239.8,
+        "txnTimestamp": "2026-03-31T10:29:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001002",
+        "narration": "NEFT/Salary/TechCorp India",
+        "type": "CREDIT",
+        "amount": 65000.0,
+        "currentBalance": 395000.0,
+        "txnTimestamp": "2026-04-01T09:00:00+05:30",
+        "category": "Income",
+        "merchant": "TechCorp India"
+      },
+      {
+        "txnId": "TXN00001172",
+        "narration": "UPI/Nykaa",
+        "type": "DEBIT",
+        "amount": 2811.43,
+        "currentBalance": 162428.37,
+        "txnTimestamp": "2026-04-01T16:32:00+05:30",
+        "category": "Shopping",
+        "merchant": "Nykaa"
+      },
+      {
+        "txnId": "TXN00001174",
+        "narration": "UPI/Nykaa",
+        "type": "DEBIT",
+        "amount": 733.71,
+        "currentBalance": 160214.42,
+        "txnTimestamp": "2026-04-02T11:55:00+05:30",
+        "category": "Shopping",
+        "merchant": "Nykaa"
+      },
+      {
+        "txnId": "TXN00001173",
+        "narration": "UPI/Cult.fit",
+        "type": "DEBIT",
+        "amount": 1480.24,
+        "currentBalance": 160948.13,
+        "txnTimestamp": "2026-04-02T14:29:00+05:30",
+        "category": "Health",
+        "merchant": "Cult.fit"
+      },
+      {
+        "txnId": "TXN00001175",
+        "narration": "UPI/DMart",
+        "type": "DEBIT",
+        "amount": 3204.36,
+        "currentBalance": 157010.06,
+        "txnTimestamp": "2026-04-02T20:21:00+05:30",
+        "category": "Groceries",
+        "merchant": "DMart"
+      },
+      {
+        "txnId": "TXN00001179",
+        "narration": "UPI/Hotstar",
+        "type": "DEBIT",
+        "amount": 296.12,
+        "currentBalance": 153959.67,
+        "txnTimestamp": "2026-04-03T14:36:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Hotstar"
+      },
+      {
+        "txnId": "TXN00001176",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 453.96,
+        "currentBalance": 156556.1,
+        "txnTimestamp": "2026-04-03T16:53:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001178",
+        "narration": "UPI/PVR Cinemas",
+        "type": "DEBIT",
+        "amount": 517.01,
+        "currentBalance": 154255.79,
+        "txnTimestamp": "2026-04-03T19:29:00+05:30",
+        "category": "Entertainment",
+        "merchant": "PVR Cinemas"
+      },
+      {
+        "txnId": "TXN00001180",
+        "narration": "UPI/Pharmeasy",
+        "type": "DEBIT",
+        "amount": 1305.62,
+        "currentBalance": 152654.05,
+        "txnTimestamp": "2026-04-03T20:02:00+05:30",
+        "category": "Health",
+        "merchant": "Pharmeasy"
+      },
+      {
+        "txnId": "TXN00001177",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 1783.3,
+        "currentBalance": 154772.8,
+        "txnTimestamp": "2026-04-03T22:22:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001182",
+        "narration": "UPI/Nykaa",
+        "type": "DEBIT",
+        "amount": 2901.51,
+        "currentBalance": 146968.96,
+        "txnTimestamp": "2026-04-04T11:32:00+05:30",
+        "category": "Shopping",
+        "merchant": "Nykaa"
+      },
+      {
+        "txnId": "TXN00001181",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 2783.58,
+        "currentBalance": 149870.47,
+        "txnTimestamp": "2026-04-04T19:24:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001183",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 592.39,
+        "currentBalance": 146376.57,
+        "txnTimestamp": "2026-04-04T21:06:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001187",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 589.75,
+        "currentBalance": 137514.81,
+        "txnTimestamp": "2026-04-05T09:15:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001185",
+        "narration": "UPI/Amazon",
+        "type": "DEBIT",
+        "amount": 3915.08,
+        "currentBalance": 139822.91,
+        "txnTimestamp": "2026-04-05T15:21:00+05:30",
+        "category": "Shopping",
+        "merchant": "Amazon"
+      },
+      {
+        "txnId": "TXN00001186",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 1718.35,
+        "currentBalance": 138104.56,
+        "txnTimestamp": "2026-04-05T19:20:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001188",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 647.06,
+        "currentBalance": 136867.75,
+        "txnTimestamp": "2026-04-05T20:06:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001184",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 2638.58,
+        "currentBalance": 143737.99,
+        "txnTimestamp": "2026-04-05T20:55:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001189",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 2550.4,
+        "currentBalance": 134317.35,
+        "txnTimestamp": "2026-04-06T07:02:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001191",
+        "narration": "UPI/Indian Oil",
+        "type": "DEBIT",
+        "amount": 1530.13,
+        "currentBalance": 132479.68,
+        "txnTimestamp": "2026-04-07T12:10:00+05:30",
+        "category": "Transport",
+        "merchant": "Indian Oil"
+      },
+      {
+        "txnId": "TXN00001192",
+        "narration": "UPI/Amazon",
+        "type": "DEBIT",
+        "amount": 4993.09,
+        "currentBalance": 127486.59,
+        "txnTimestamp": "2026-04-07T19:39:00+05:30",
+        "category": "Shopping",
+        "merchant": "Amazon"
+      },
+      {
+        "txnId": "TXN00001190",
+        "narration": "UPI/KFC",
+        "type": "DEBIT",
+        "amount": 307.54,
+        "currentBalance": 134009.81,
+        "txnTimestamp": "2026-04-07T20:09:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "KFC"
+      },
+      {
+        "txnId": "TXN00001194",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 957.46,
+        "currentBalance": 125671.34,
+        "txnTimestamp": "2026-04-08T07:57:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001193",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 857.79,
+        "currentBalance": 126628.8,
+        "txnTimestamp": "2026-04-08T21:40:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001198",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 42.88,
+        "currentBalance": 122821.22,
+        "txnTimestamp": "2026-04-09T16:44:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001195",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 442.18,
+        "currentBalance": 125229.16,
+        "txnTimestamp": "2026-04-09T21:22:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001196",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 1566.44,
+        "currentBalance": 123662.72,
+        "txnTimestamp": "2026-04-09T21:54:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001197",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 798.62,
+        "currentBalance": 122864.1,
+        "txnTimestamp": "2026-04-09T22:06:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001199",
+        "narration": "UPI/Chai Point",
+        "type": "DEBIT",
+        "amount": 91.17,
+        "currentBalance": 122730.05,
+        "txnTimestamp": "2026-04-10T08:58:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Chai Point"
+      },
+      {
+        "txnId": "TXN00001271",
+        "narration": "UPI/Barbeque Nation",
+        "type": "DEBIT",
+        "amount": 12500.0,
+        "currentBalance": -105389.66,
+        "txnTimestamp": "2026-04-10T11:00:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Barbeque Nation",
+        "is_anomaly": true
+      },
+      {
+        "txnId": "TXN00001200",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 4327.22,
+        "currentBalance": 118402.83,
+        "txnTimestamp": "2026-04-10T14:38:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001201",
+        "narration": "UPI/Hotstar",
+        "type": "DEBIT",
+        "amount": 244.49,
+        "currentBalance": 118158.34,
+        "txnTimestamp": "2026-04-10T15:43:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Hotstar"
+      },
+      {
+        "txnId": "TXN00001203",
+        "narration": "UPI/Hotstar",
+        "type": "DEBIT",
+        "amount": 162.52,
+        "currentBalance": 116792.59,
+        "txnTimestamp": "2026-04-11T16:20:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Hotstar"
+      },
+      {
+        "txnId": "TXN00001202",
+        "narration": "UPI/BigBasket",
+        "type": "DEBIT",
+        "amount": 1203.23,
+        "currentBalance": 116955.11,
+        "txnTimestamp": "2026-04-11T21:02:00+05:30",
+        "category": "Groceries",
+        "merchant": "BigBasket"
+      },
+      {
+        "txnId": "TXN00001204",
+        "narration": "UPI/Flipkart",
+        "type": "DEBIT",
+        "amount": 1755.52,
+        "currentBalance": 115037.07,
+        "txnTimestamp": "2026-04-12T18:33:00+05:30",
+        "category": "Shopping",
+        "merchant": "Flipkart"
+      },
+      {
+        "txnId": "TXN00001207",
+        "narration": "UPI/Flipkart",
+        "type": "DEBIT",
+        "amount": 8671.34,
+        "currentBalance": 103041.12,
+        "txnTimestamp": "2026-04-12T19:54:00+05:30",
+        "category": "Shopping",
+        "merchant": "Flipkart"
+      },
+      {
+        "txnId": "TXN00001206",
+        "narration": "UPI/Electricity Board",
+        "type": "DEBIT",
+        "amount": 2971.43,
+        "currentBalance": 111712.46,
+        "txnTimestamp": "2026-04-12T21:04:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Electricity Board"
+      },
+      {
+        "txnId": "TXN00001205",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 353.18,
+        "currentBalance": 114683.89,
+        "txnTimestamp": "2026-04-12T22:51:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001208",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 554.81,
+        "currentBalance": 102486.31,
+        "txnTimestamp": "2026-04-13T07:16:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001210",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 158.01,
+        "currentBalance": 101982.92,
+        "txnTimestamp": "2026-04-13T14:30:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001211",
+        "narration": "UPI/Haldirams",
+        "type": "DEBIT",
+        "amount": 374.58,
+        "currentBalance": 101608.34,
+        "txnTimestamp": "2026-04-13T14:41:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Haldirams"
+      },
+      {
+        "txnId": "TXN00001209",
+        "narration": "UPI/Zepto",
+        "type": "DEBIT",
+        "amount": 345.38,
+        "currentBalance": 102140.93,
+        "txnTimestamp": "2026-04-13T15:37:00+05:30",
+        "category": "Groceries",
+        "merchant": "Zepto"
+      },
+      {
+        "txnId": "TXN00001212",
+        "narration": "UPI/Zepto",
+        "type": "DEBIT",
+        "amount": 734.76,
+        "currentBalance": 100873.58,
+        "txnTimestamp": "2026-04-13T16:41:00+05:30",
+        "category": "Groceries",
+        "merchant": "Zepto"
+      },
+      {
+        "txnId": "TXN00001213",
+        "narration": "UPI/Blinkit",
+        "type": "DEBIT",
+        "amount": 163.49,
+        "currentBalance": 100710.09,
+        "txnTimestamp": "2026-04-14T08:19:00+05:30",
+        "category": "Groceries",
+        "merchant": "Blinkit"
+      },
+      {
+        "txnId": "TXN00001214",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 700.3,
+        "currentBalance": 100009.79,
+        "txnTimestamp": "2026-04-14T11:24:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001215",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 4011.46,
+        "currentBalance": 95998.33,
+        "txnTimestamp": "2026-04-14T20:37:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001216",
+        "narration": "UPI/Nykaa",
+        "type": "DEBIT",
+        "amount": 2033.78,
+        "currentBalance": 93964.55,
+        "txnTimestamp": "2026-04-14T22:39:00+05:30",
+        "category": "Shopping",
+        "merchant": "Nykaa"
+      },
+      {
+        "txnId": "TXN00001218",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 3050.9,
+        "currentBalance": 90150.04,
+        "txnTimestamp": "2026-04-15T10:43:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001220",
+        "narration": "UPI/1mg",
+        "type": "DEBIT",
+        "amount": 216.66,
+        "currentBalance": 89367.79,
+        "txnTimestamp": "2026-04-15T10:54:00+05:30",
+        "category": "Health",
+        "merchant": "1mg"
+      },
+      {
+        "txnId": "TXN00001217",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 763.61,
+        "currentBalance": 93200.94,
+        "txnTimestamp": "2026-04-15T13:28:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001219",
+        "narration": "UPI/PVR Cinemas",
+        "type": "DEBIT",
+        "amount": 565.59,
+        "currentBalance": 89584.45,
+        "txnTimestamp": "2026-04-15T18:03:00+05:30",
+        "category": "Entertainment",
+        "merchant": "PVR Cinemas"
+      },
+      {
+        "txnId": "TXN00001221",
+        "narration": "UPI/Blinkit",
+        "type": "DEBIT",
+        "amount": 998.39,
+        "currentBalance": 88369.4,
+        "txnTimestamp": "2026-04-16T07:03:00+05:30",
+        "category": "Groceries",
+        "merchant": "Blinkit"
+      },
+      {
+        "txnId": "TXN00001224",
+        "narration": "UPI/Croma",
+        "type": "DEBIT",
+        "amount": 2065.22,
+        "currentBalance": 84966.98,
+        "txnTimestamp": "2026-04-16T11:08:00+05:30",
+        "category": "Shopping",
+        "merchant": "Croma"
+      },
+      {
+        "txnId": "TXN00001222",
+        "narration": "UPI/Hotstar",
+        "type": "DEBIT",
+        "amount": 297.32,
+        "currentBalance": 88072.08,
+        "txnTimestamp": "2026-04-16T13:04:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Hotstar"
+      },
+      {
+        "txnId": "TXN00001223",
+        "narration": "UPI/Indian Oil",
+        "type": "DEBIT",
+        "amount": 1039.88,
+        "currentBalance": 87032.2,
+        "txnTimestamp": "2026-04-16T14:21:00+05:30",
+        "category": "Transport",
+        "merchant": "Indian Oil"
+      },
+      {
+        "txnId": "TXN00001225",
+        "narration": "UPI/Airtel",
+        "type": "DEBIT",
+        "amount": 264.96,
+        "currentBalance": 84702.02,
+        "txnTimestamp": "2026-04-17T07:08:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Airtel"
+      },
+      {
+        "txnId": "TXN00001227",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 277.41,
+        "currentBalance": 84087.61,
+        "txnTimestamp": "2026-04-17T08:08:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001228",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 550.03,
+        "currentBalance": 83537.58,
+        "txnTimestamp": "2026-04-17T09:30:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001229",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 3539.71,
+        "currentBalance": 79997.87,
+        "txnTimestamp": "2026-04-17T10:28:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001226",
+        "narration": "UPI/Haldirams",
+        "type": "DEBIT",
+        "amount": 337.0,
+        "currentBalance": 84365.02,
+        "txnTimestamp": "2026-04-17T14:37:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Haldirams"
+      },
+      {
+        "txnId": "TXN00001233",
+        "narration": "UPI/DMart",
+        "type": "DEBIT",
+        "amount": 2629.04,
+        "currentBalance": 75368.41,
+        "txnTimestamp": "2026-04-18T09:08:00+05:30",
+        "category": "Groceries",
+        "merchant": "DMart"
+      },
+      {
+        "txnId": "TXN00001230",
+        "narration": "UPI/Indian Oil",
+        "type": "DEBIT",
+        "amount": 608.41,
+        "currentBalance": 79389.46,
+        "txnTimestamp": "2026-04-18T16:29:00+05:30",
+        "category": "Transport",
+        "merchant": "Indian Oil"
+      },
+      {
+        "txnId": "TXN00001234",
+        "narration": "UPI/Mahanagar Gas",
+        "type": "DEBIT",
+        "amount": 869.77,
+        "currentBalance": 74498.64,
+        "txnTimestamp": "2026-04-18T17:24:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Mahanagar Gas"
+      },
+      {
+        "txnId": "TXN00001231",
+        "narration": "UPI/Swiggy",
+        "type": "DEBIT",
+        "amount": 799.08,
+        "currentBalance": 78590.38,
+        "txnTimestamp": "2026-04-18T19:27:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Swiggy"
+      },
+      {
+        "txnId": "TXN00001232",
+        "narration": "UPI/Zepto",
+        "type": "DEBIT",
+        "amount": 592.93,
+        "currentBalance": 77997.45,
+        "txnTimestamp": "2026-04-18T21:04:00+05:30",
+        "category": "Groceries",
+        "merchant": "Zepto"
+      },
+      {
+        "txnId": "TXN00001236",
+        "narration": "UPI/JioMart",
+        "type": "DEBIT",
+        "amount": 1857.93,
+        "currentBalance": 71332.94,
+        "txnTimestamp": "2026-04-19T13:27:00+05:30",
+        "category": "Groceries",
+        "merchant": "JioMart"
+      },
+      {
+        "txnId": "TXN00001238",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 693.84,
+        "currentBalance": 68957.28,
+        "txnTimestamp": "2026-04-19T17:42:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001235",
+        "narration": "UPI/Tata Power",
+        "type": "DEBIT",
+        "amount": 1307.77,
+        "currentBalance": 73190.87,
+        "txnTimestamp": "2026-04-19T20:06:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Tata Power"
+      },
+      {
+        "txnId": "TXN00001237",
+        "narration": "UPI/Udemy",
+        "type": "DEBIT",
+        "amount": 1681.82,
+        "currentBalance": 69651.12,
+        "txnTimestamp": "2026-04-19T21:25:00+05:30",
+        "category": "Education",
+        "merchant": "Udemy"
+      },
+      {
+        "txnId": "TXN00001239",
+        "narration": "UPI/Electricity Board",
+        "type": "DEBIT",
+        "amount": 3374.7,
+        "currentBalance": 65582.58,
+        "txnTimestamp": "2026-04-19T22:04:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Electricity Board"
+      },
+      {
+        "txnId": "TXN00001240",
+        "narration": "UPI/BigBasket",
+        "type": "DEBIT",
+        "amount": 1522.88,
+        "currentBalance": 64059.7,
+        "txnTimestamp": "2026-04-20T18:51:00+05:30",
+        "category": "Groceries",
+        "merchant": "BigBasket"
+      },
+      {
+        "txnId": "TXN00001242",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 1939.96,
+        "currentBalance": 61818.74,
+        "txnTimestamp": "2026-04-21T16:22:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001241",
+        "narration": "UPI/Haldirams",
+        "type": "DEBIT",
+        "amount": 301.0,
+        "currentBalance": 63758.7,
+        "txnTimestamp": "2026-04-21T20:22:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Haldirams"
+      },
+      {
+        "txnId": "TXN00001243",
+        "narration": "UPI/Ola",
+        "type": "DEBIT",
+        "amount": 322.99,
+        "currentBalance": 61495.75,
+        "txnTimestamp": "2026-04-22T14:54:00+05:30",
+        "category": "Transport",
+        "merchant": "Ola"
+      },
+      {
+        "txnId": "TXN00001244",
+        "narration": "UPI/PVR Cinemas",
+        "type": "DEBIT",
+        "amount": 378.65,
+        "currentBalance": 61117.1,
+        "txnTimestamp": "2026-04-23T15:36:00+05:30",
+        "category": "Entertainment",
+        "merchant": "PVR Cinemas"
+      },
+      {
+        "txnId": "TXN00001245",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 2444.0,
+        "currentBalance": 58673.1,
+        "txnTimestamp": "2026-04-24T07:38:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001246",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 376.12,
+        "currentBalance": 58296.98,
+        "txnTimestamp": "2026-04-24T16:58:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001248",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 369.56,
+        "currentBalance": 57646.79,
+        "txnTimestamp": "2026-04-25T07:05:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001247",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 280.63,
+        "currentBalance": 58016.35,
+        "txnTimestamp": "2026-04-25T11:36:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001249",
+        "narration": "UPI/Delhi Metro",
+        "type": "DEBIT",
+        "amount": 36.79,
+        "currentBalance": 57610.0,
+        "txnTimestamp": "2026-04-25T17:10:00+05:30",
+        "category": "Transport",
+        "merchant": "Delhi Metro"
+      },
+      {
+        "txnId": "TXN00001251",
+        "narration": "UPI/Dominos",
+        "type": "DEBIT",
+        "amount": 362.96,
+        "currentBalance": 54349.58,
+        "txnTimestamp": "2026-04-26T08:43:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Dominos"
+      },
+      {
+        "txnId": "TXN00001250",
+        "narration": "UPI/Electricity Board",
+        "type": "DEBIT",
+        "amount": 2897.46,
+        "currentBalance": 54712.54,
+        "txnTimestamp": "2026-04-26T09:56:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Electricity Board"
+      },
+      {
+        "txnId": "TXN00001252",
+        "narration": "UPI/DMart",
+        "type": "DEBIT",
+        "amount": 2050.9,
+        "currentBalance": 52298.68,
+        "txnTimestamp": "2026-04-26T20:31:00+05:30",
+        "category": "Groceries",
+        "merchant": "DMart"
+      },
+      {
+        "txnId": "TXN00001257",
+        "narration": "UPI/Electricity Board",
+        "type": "DEBIT",
+        "amount": 1685.93,
+        "currentBalance": 46557.78,
+        "txnTimestamp": "2026-04-27T07:31:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Electricity Board"
+      },
+      {
+        "txnId": "TXN00001255",
+        "narration": "UPI/Jio",
+        "type": "DEBIT",
+        "amount": 406.59,
+        "currentBalance": 48434.42,
+        "txnTimestamp": "2026-04-27T08:00:00+05:30",
+        "category": "Bills & Utilities",
+        "merchant": "Jio"
+      },
+      {
+        "txnId": "TXN00001253",
+        "narration": "UPI/Coursera",
+        "type": "DEBIT",
+        "amount": 2819.5,
+        "currentBalance": 49479.18,
+        "txnTimestamp": "2026-04-27T10:22:00+05:30",
+        "category": "Education",
+        "merchant": "Coursera"
+      },
+      {
+        "txnId": "TXN00001256",
+        "narration": "UPI/Rapido",
+        "type": "DEBIT",
+        "amount": 190.71,
+        "currentBalance": 48243.71,
+        "txnTimestamp": "2026-04-27T11:48:00+05:30",
+        "category": "Transport",
+        "merchant": "Rapido"
+      },
+      {
+        "txnId": "TXN00001254",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 638.17,
+        "currentBalance": 48841.01,
+        "txnTimestamp": "2026-04-27T22:33:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001259",
+        "narration": "UPI/Netflix",
+        "type": "DEBIT",
+        "amount": 377.68,
+        "currentBalance": 42068.13,
+        "txnTimestamp": "2026-04-28T08:27:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Netflix"
+      },
+      {
+        "txnId": "TXN00001258",
+        "narration": "UPI/Flipkart",
+        "type": "DEBIT",
+        "amount": 4111.97,
+        "currentBalance": 42445.81,
+        "txnTimestamp": "2026-04-28T14:32:00+05:30",
+        "category": "Shopping",
+        "merchant": "Flipkart"
+      },
+      {
+        "txnId": "TXN00001260",
+        "narration": "UPI/Barbeque Nation",
+        "type": "DEBIT",
+        "amount": 2365.98,
+        "currentBalance": 39702.15,
+        "txnTimestamp": "2026-04-28T17:36:00+05:30",
+        "category": "Food & Dining",
+        "merchant": "Barbeque Nation"
+      },
+      {
+        "txnId": "TXN00001261",
+        "narration": "UPI/Dr Lal PathLabs",
+        "type": "DEBIT",
+        "amount": 1189.73,
+        "currentBalance": 38512.42,
+        "txnTimestamp": "2026-04-28T20:18:00+05:30",
+        "category": "Health",
+        "merchant": "Dr Lal PathLabs"
+      },
+      {
+        "txnId": "TXN00001262",
+        "narration": "UPI/Apollo Pharmacy",
+        "type": "DEBIT",
+        "amount": 1935.78,
+        "currentBalance": 36576.64,
+        "txnTimestamp": "2026-04-29T12:51:00+05:30",
+        "category": "Health",
+        "merchant": "Apollo Pharmacy"
+      },
+      {
+        "txnId": "TXN00001263",
+        "narration": "UPI/Unacademy",
+        "type": "DEBIT",
+        "amount": 2799.42,
+        "currentBalance": 33777.22,
+        "txnTimestamp": "2026-04-30T09:27:00+05:30",
+        "category": "Education",
+        "merchant": "Unacademy"
+      },
+      {
+        "txnId": "TXN00001266",
+        "narration": "UPI/Hotstar",
+        "type": "DEBIT",
+        "amount": 160.46,
+        "currentBalance": 32200.03,
+        "txnTimestamp": "2026-04-30T10:33:00+05:30",
+        "category": "Entertainment",
+        "merchant": "Hotstar"
+      },
+      {
+        "txnId": "TXN00001267",
+        "narration": "UPI/Rapido",
+        "type": "DEBIT",
+        "amount": 89.69,
+        "currentBalance": 32110.34,
+        "txnTimestamp": "2026-04-30T11:15:00+05:30",
+        "category": "Transport",
+        "merchant": "Rapido"
+      },
+      {
+        "txnId": "TXN00001265",
+        "narration": "UPI/Zepto",
+        "type": "DEBIT",
+        "amount": 706.78,
+        "currentBalance": 32360.49,
+        "txnTimestamp": "2026-04-30T17:14:00+05:30",
+        "category": "Groceries",
+        "merchant": "Zepto"
+      },
+      {
+        "txnId": "TXN00001264",
+        "narration": "UPI/Blinkit",
+        "type": "DEBIT",
+        "amount": 709.95,
+        "currentBalance": 33067.27,
+        "txnTimestamp": "2026-04-30T19:33:00+05:30",
+        "category": "Groceries",
+        "merchant": "Blinkit"
+      }
+    ]
+  }
+}

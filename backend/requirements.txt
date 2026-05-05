@@ -1,0 +1,23 @@
+# FastAPI
+fastapi==0.115.12
+uvicorn==0.34.2
+python-dotenv==1.1.0
+pydantic==2.11.2
+
+# MCP
+mcp[cli]>=1.9.0
+
+# LLM
+google-genai>=1.14.0
+langchain-google-genai>=2.1.0
+langchain>=0.3.25
+langchain-core>=0.3.58
+
+# Memory
+mem0ai>=0.1.70
+
+# Data
+pandas>=2.2.0
+
+# CORS
+starlette>=0.46.0
