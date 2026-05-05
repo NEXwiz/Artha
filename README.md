@@ -176,20 +176,3 @@ The baseline agent is a simple single-chain LLM that dumps the last 50 transacti
 3. "Am I over my grocery budget?" — MCP uses `check_budget` → exact % and remaining amount
 4. "What's my average daily spending?" — MCP aggregates all data; baseline approximates from 50 txns
 
-## Project Metrics
-
-| Stat | Value |
-|------|-------|
-| **Total MCP Tools** | 13 |
-| **MCP Servers** | 3 |
-| **Mock Transactions** | 272 |
-| **Indian Merchants** | 60+ |
-| **Spending Categories** | 10 |
-| **Benchmark Questions** | 20 |
-| **Frontend Views** | 3 (Chat, Dashboard, Memory) |
-| **API Endpoints** | 12 |
-| **LLM Model** | Gemini 2.5 Flash |
-
-## License
-
-MIT
